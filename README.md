@@ -23,10 +23,6 @@ python manage.py runserver
 python manage.py test repairs
 ```
 
-تست‌ 
-
-Uploading Rec 0022.mp4…
-
 ها رو خودم اجرا کردم: **۷ تست، همه OK**  (شماره نامعتبر، ندیدن درخواست بقیه، تغییر وضعیت توسط مشتری، تکراری نبودن `client_request_id`، بستن بدون note، تغییر وضعیت غیرمجاز، و ذخیره شدن تاریخچه)
 
 ## چند تا نمونه curl
